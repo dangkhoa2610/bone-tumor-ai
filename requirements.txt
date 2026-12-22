@@ -1,0 +1,11 @@
+torch
+torchvision
+timm
+opencv-python-headless
+albumentations
+numpy
+pandas
+Pillow
+streamlit
+grad-cam
+plotly

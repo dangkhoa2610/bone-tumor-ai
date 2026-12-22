@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+.vscode/
+venv/
+# Bỏ qua thư mục trọng số nếu các file .pth / .pt nặng hơn 100MB
+weights/*.pth
+weights/*.pt
